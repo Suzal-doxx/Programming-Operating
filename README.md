@@ -49,3 +49,13 @@ Programming-Operating/
 │
 └── README.md
 ```
+
+Topics Covered
+- Basic C programming
+- Process management and process identification
+- Process ID (PID) and Parent Process ID (PPID)
+- Process execution and exit status
+- C data types and memory allocation
+- Memory segments: Text, Data, BSS, Stack and Heap
+- Pointers and dynamic memory allocation
+- C functions, arguments and return values
