@@ -5,8 +5,10 @@ This repository contains my practical work, C programs, and exercises completed 
 The repository is organised into different folders according to lecture topics and laboratory exercises.
 
 Repository Structure
-Programming-Operating/
+## Repository Structure
 
+```text
+Programming-Operating/
 │
 ├── LECTURE_2/
 │   ├── test.c
@@ -46,3 +48,4 @@ Programming-Operating/
 │   └── README.md
 │
 └── README.md
+```
