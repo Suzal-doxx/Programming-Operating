@@ -65,17 +65,32 @@ Technologies and Tools
 - Compiler: GCC
 - Operating System: Kali Linux
 
-How to Compile and Run
+## How to Compile and Run
+
 Make sure GCC is installed on your Linux system.
 
-Check GCC:
-gcc --version
-Navigate to the required folder:
-cd OS_LAB_5
-Compile a C program:
-gcc type1.c -o type1
-Run the compiled program:
-./type1
+**Check GCC installation:**
 
-- Editor: Visual Studio Code
-- Version Control: Git and GitHub
+```bash
+gcc --version
+```
+
+**Navigate to the required folder:**
+
+```bash
+cd OS_LAB_5
+```
+
+**Compile a C program:**
+
+```bash
+gcc type1.c -o type1
+```
+
+**Run the compiled program:**
+
+```bash
+./type1
+```
+
+## Learning Objectives
