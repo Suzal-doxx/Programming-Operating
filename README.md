@@ -59,3 +59,10 @@ Topics Covered
 - Memory segments: Text, Data, BSS, Stack and Heap
 - Pointers and dynamic memory allocation
 - C functions, arguments and return values
+
+Technologies and Tools
+- Programming Language: C
+- Compiler: GCC
+- Operating System: Kali Linux
+- Editor: Visual Studio Code
+- Version Control: Git and GitHub
