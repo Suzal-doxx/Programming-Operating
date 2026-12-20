@@ -90,6 +90,14 @@ gcc type1.c -o type1
 **Run the compiled program:**
 
 ```bash
+
+The purpose of this repository is to practise C programming and understand how operating systems manage processes and memory.
+
+Each laboratory folder contains the source code and a separate README file explaining the programs and concepts covered.
+Author
+Sujal Shrestha
+
+BSc. (Hons) Ethical Hacking and Cybersecurity
 ./type1
 ```
 
