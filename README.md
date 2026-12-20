@@ -6,6 +6,7 @@ The repository is organised into different folders according to lecture topics a
 
 Repository Structure
 Programming-Operating/
+
 │
 ├── LECTURE_2/
 │   ├── test.c
