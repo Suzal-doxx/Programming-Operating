@@ -5,3 +5,43 @@ This repository contains my practical work, C programs, and exercises completed 
 The repository is organised into different folders according to lecture topics and laboratory exercises.
 
 Repository Structure
+Programming-Operating/
+│
+├── LECTURE_2/
+│   ├── test.c
+│   └── README.md
+│
+├── OS_LAB_2/
+│   ├── alive.c
+│   ├── control.c
+│   ├── exit.c
+│   ├── indentity.c
+│   ├── input.c
+│   └── README.md
+│
+├── OS_LAB_2.1/
+│   ├── procinfo.c
+│   └── README.md
+│
+├── OS_LAB_3/
+│   ├── Lab1_data_types.c
+│   ├── Lab2_memory_segments.c
+│   ├── Lab3_pointer_heap.c
+│   └── README.md
+│
+├── OS_LAB_3.1/
+│   ├── demo.c
+│   └── README.md
+│
+├── OS_LAB_3.2/
+│   ├── demo.c
+│   └── README.md
+│
+├── OS_LAB_5/
+│   ├── type1.c
+│   ├── type2.c
+│   ├── type3.c
+│   ├── type4.c
+│   └── README.md
+│
+└── README.md
